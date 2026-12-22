@@ -1,4 +1,4 @@
-"""Automated job application tracker (standard library only).
+"""Automated job application tracker.
 
   python jobtracker.py add "Acme" "Backend Developer" --url https://acme.example/jobs/1
   python jobtracker.py list [--status applied]
