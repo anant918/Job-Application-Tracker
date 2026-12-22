@@ -1,0 +1,7 @@
+jobs.db
+jobs.csv
+my_applications.csv
+emails/
+demo_run/
+__pycache__/
+.ipynb_checkpoints/
